@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact vs unlimited token approval for DeFi: when to choose</title>
+<meta name="description" content="Compare exact vs unlimited token approvals for DeFi and set a repeatable policy for treasury wallets, spenders and records.">
+<link rel="canonical" href="https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f3f4f7">
+<meta name="author" content="The Blocktape Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blocktape">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Exact vs unlimited token approvals for DeFi">
+<meta property="og:description" content="Compare exact vs unlimited token approvals for DeFi and set a repeatable policy for treasury wallets, spenders and records.">
+<meta property="og:url" content="https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/">
+<meta property="og:image" content="https://aboutdefi.github.io/assets/covers/exact-vs-unlimited-token-approvals-for-defi-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exact vs unlimited token approvals for DeFi"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Exact vs unlimited token approvals for DeFi">
+<meta name="twitter:description" content="Compare exact vs unlimited token approvals for DeFi and set a repeatable policy for treasury wallets, spenders and records.">
+<meta property="article:published_time" content="2026-12-03T23:35:42+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5cca27938f.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blocktape" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/#article",
+      "headline": "Exact vs unlimited token approvals for DeFi",
+      "isAccessibleForFree": true,
+      "description": "Compare exact vs unlimited token approvals for DeFi and set a repeatable policy for treasury wallets, spenders and records.",
+      "datePublished": "2026-12-03T23:35:42+00:00",
+      "dateModified": "2026-12-03T23:35:42+00:00",
+      "url": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/",
+      "mainEntityOfPage": {
+        "@id": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "wordCount": 334,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/exact-vs-unlimited-token-approvals-for-defi-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/exact-vs-unlimited-token-approvals-for-defi-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/exact-vs-unlimited-token-approvals-for-defi-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aboutdefi.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Exact vs unlimited token approvals for DeFi",
+          "item": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://aboutdefi.github.io/#org",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://aboutdefi.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aboutdefi.github.io/#website",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Blocktape reports crypto news: exchange and market moves, protocol upgrades, token launches, security incidents, regulation and enforcement across chains."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/#webpage",
+      "url": "https://aboutdefi.github.io/exact-vs-unlimited-token-approvals-for-defi/",
+      "name": "Exact vs unlimited token approval for DeFi: when to choose",
+      "isPartOf": {
+        "@id": "https://aboutdefi.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1723f48" href="#main">Skip to main content</a>
+<header class="s7ad23b1">
+  <div class="s391985a s96dce8e">
+    <a class="se6ac7dd" href="/">Blocktape</a>
+    <p class="s0856806">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s391985a s769e092">
+  <div class="sa3952f2">
+    <header class="s4d4a408">
+      <h1 class="se0278f7">Exact vs unlimited token approvals for DeFi</h1>
+<p class="sd06bb4e">Compare exact vs unlimited token approvals for DeFi and set a repeatable policy for treasury wallets, spenders and records.</p>      <p class="s9113865">
+        <span class="s12e7d28">The Blocktape Editors</span>
+        <span class="s27d9430"><time class="sf928d55" datetime="2026-12-03T23:35:42+00:00">Dec 3, 2026 · 23:35 UTC</time><span class="sd47928e">2 min read</span></span>
+        <span class="s2da8688">545119</span>
+      </p>
+    </header>
+    <figure class="s154f77a"><img width="1200" height="630" fetchpriority="high" class="scecec1a" src="/assets/covers/exact-vs-unlimited-token-approvals-for-defi.jpg" alt="Exact vs unlimited token approvals for DeFi"></figure>
+    <div class="s4d974d2">
+      <p>Yes: choose exact ERC-20 allowances over unlimited approvals when the spender is unfamiliar, transactions are occasional or the wallet holds substantial reserves. Consider unlimited approvals only for reviewed, frequent operations from a deliberately limited spending wallet.</p>
+<p>An ERC-20 allowance is a token holder’s permission for a named spender to transfer up to a stated amount. The choice is between bounded authorization and continuing authorization; convenience trades against ongoing exposure if the spender is compromised.</p>
+<p>Exact allowances cap what the spender can take under that approval, but they may require another paid approval when the amount is used up. Unlimited approvals reduce repeated prompts, yet later deposits to the same wallet remain exposed to that spender while the allowance persists.</p>
+<h2>Compare allowances by balance, spender and frequency</h2>
+<p>For a wallet holding substantial DAI reserves, an exact allowance limits the authorized amount; an unlimited one can cover future deposits too. For an unfamiliar spender, exact authorization bounds exposure; unlimited authorization keeps the permission open. For a reviewed spender used often, unlimited approval can avoid repeated approval transactions, while an occasional transfer is more likely to suit an exact cap.</p>
+<p>ERC-20’s Approval event records the owner, spender and value. EIP-20 also says interfaces should set an existing allowance to zero before setting a new nonzero value. An approval replaces the previous allowance; it does not add to it, so a changed cap may need a zero approval followed by a new approval.</p>
+<p>A small treasury moving DAI across networks can compare routes on Bungee Bridge, then submit the selected transfer with the required allowance at <a href="https://bungeebridge.co" rel="noopener">bungeebridge.co</a>. Bungee Bridge can reuse an existing allowance when it is sufficient, avoiding a separate approval transaction; the treasury should still confirm the spender and amount before signing.</p>
+<p>Record the chain, token, spender, cap and transaction hash for each approval. A written policy can set exact allowances as the default, reserve unlimited approvals for reviewed repeat operations, and name the spending wallet that holds only the funds needed for that work.</p>
+    </div>
+    <section class="s608c366">
+      <h2 class="sfd47c21">Related stories</h2>
+      <ul class="sa90e6d4">
+        <li><a href="/homeland-security-task-force-launches-trm-backed-scam-center/">Homeland Security Task Force launches TRM-backed scam center</a></li>
+        <li><a href="/how-to-extend-a-tron-energy-rental-on-justlend-dao/">How to Extend a TRON Energy Rental on JustLend DAO</a></li>
+        <li><a href="/why-are-my-tokens-missing-after-a-fermi-swap-find-the-approval/">Why are my tokens missing after a fermi swap? Find the approval</a></li>
+        <li><a href="/galaxy-led-deal-will-repay-most-of-skys-largest-stusds-loan/">Galaxy-led deal will repay most of Sky’s largest stUSDS loan</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="s68d4aa4">
+  <div class="s391985a sb73b682">
+    <p class="sfe2a340">Blocktape</p>
+    <nav class="s68d87bb" aria-label="Site">
+      <ul>
+        <li><a href="/">Front page</a></li>
+        <li><a href="/archive/">All posts</a></li>
+        <li><a href="/about/">Masthead</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+      </ul>
+    </nav>
+    <p class="s2c909db">Independent crypto coverage, for information only.</p>
+    <p class="s57d7fcf">© 2026 Blocktape</p>
+  </div>
+</footer>
+</body>
+</html>
