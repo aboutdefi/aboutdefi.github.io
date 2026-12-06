@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to revoke Mantle bridge token approvals | Blocktape</title>
+<meta name="description" content="How to revoke an unused Mantle token bridge approval: find the spender, set approval to 0, verify the allowance.">
+<link rel="canonical" href="https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f3f4f7">
+<meta name="author" content="The Blocktape Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blocktape">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Mantle bridge token approval vs inventory: pick what you can trace">
+<meta property="og:description" content="How to revoke an unused Mantle token bridge approval: find the spender, set approval to 0, verify the allowance.">
+<meta property="og:url" content="https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/">
+<meta property="og:image" content="https://aboutdefi.github.io/assets/covers/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mantle bridge token approval vs inventory: pick what you can trace"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mantle bridge token approval vs inventory: pick what you can trace">
+<meta name="twitter:description" content="How to revoke an unused Mantle token bridge approval: find the spender, set approval to 0, verify the allowance.">
+<meta property="article:published_time" content="2026-12-06T06:28:30+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5cca27938f.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blocktape" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/#article",
+      "headline": "Mantle bridge token approval vs inventory: pick what you can trace",
+      "isAccessibleForFree": true,
+      "description": "How to revoke an unused Mantle token bridge approval: find the spender, set approval to 0, verify the allowance.",
+      "datePublished": "2026-12-06T06:28:30+00:00",
+      "dateModified": "2026-12-06T06:28:30+00:00",
+      "url": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/",
+      "mainEntityOfPage": {
+        "@id": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "wordCount": 470,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aboutdefi.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mantle bridge token approval vs inventory: pick what you can trace",
+          "item": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://aboutdefi.github.io/#org",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://aboutdefi.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aboutdefi.github.io/#website",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Blocktape reports crypto news: exchange and market moves, protocol upgrades, token launches, security incidents, regulation and enforcement across chains."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/#webpage",
+      "url": "https://aboutdefi.github.io/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/",
+      "name": "How to revoke Mantle bridge token approvals | Blocktape",
+      "isPartOf": {
+        "@id": "https://aboutdefi.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1723f48" href="#main">Skip to main content</a>
+<header class="s7ad23b1">
+  <div class="s391985a s96dce8e">
+    <a class="se6ac7dd" href="/">Blocktape</a>
+    <p class="s0856806">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s391985a s769e092">
+  <div class="sa3952f2">
+    <header class="s4d4a408">
+      <h1 class="se0278f7">Mantle bridge token approval vs inventory: pick what you can trace</h1>
+<p class="sd06bb4e">How to revoke an unused Mantle token bridge approval: find the spender, set approval to 0, verify the allowance.</p>      <p class="s9113865">
+        <span class="s12e7d28">The Blocktape Editors</span>
+        <span class="s27d9430"><time class="sf928d55" datetime="2026-12-06T06:28:30+00:00">Dec 6, 2026 · 06:28 UTC</time><span class="sd47928e">3 min read</span></span>
+        <span class="s2da8688">b12d05</span>
+      </p>
+    </header>
+    <figure class="s154f77a"><img width="1200" height="630" fetchpriority="high" class="scecec1a" src="/assets/covers/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace.jpg" alt="Mantle bridge token approval vs inventory: pick what you can trace"></figure>
+    <div class="s4d974d2">
+      <p>For a Mantle bridge token approval, start from the original approval transaction when you have it; start from a wallet-wide allowance inventory when you are cleaning the whole wallet. In both cases the revocation is the same ERC-20 action: approve(spender, 0) on the network where the allowance was granted.</p>
+<p>The Mantle network bridge is a cross-chain token bridge. It moves tokens between Ethereum and Mantle: deposits go to Mantle, withdrawals come back to Ethereum. The approval gives the bridge contract permission to spend a token balance on the chain where the allowance was granted. Ethereum and Mantle token contracts maintain separate allowance state, so a zero approval on one chain does not change the allowance on the other.</p>
+<p>As of December 2026, the ERC-20 specification (EIP-20) says approve overwrites the existing allowance with the value passed. A successful approve call emits an Approval event. The event’s fields — owner, spender, value — are the record you compare against the final allowance read.</p>
+<p>To revoke an unused Mantle token bridge approval, you need the spender recorded in that original Approval event. At <a href="https://mantlebridge.us" rel="noopener">mantlebridge.us</a> you can open the approval transaction, read the spender, and submit the zero approval.</p>
+<p>The owner wallet needs native gas on the original network.</p>
+<ol>
+<li>Find the original approval transaction. If the approval was on Ethereum, open it on Etherscan and go to the Logs tab; if it was on Mantle, use the Mantle explorer. Read the Approval event. The spender field is the bridge contract address; the token contract and owner come from the same event. A typo here is why a revocation can succeed against the wrong spender while the bridge permission stays live.</li>
+<li>Connect the owner wallet to the token contract on that same network and call approve. Put the spender from the Approval event in the spender field and 0 in the value field. The address calling approve must be the owner; an allowance belongs to the owner-spender pair, not to a wallet label.</li>
+<li>Wait for confirmation, inspect the receipt for the Approval log, then read allowance(owner, spender) on the token contract. A return value of 0 means the bridge approval is gone. If the read returns anything else, compare the spender with the original event, confirm the transaction was mined, and repeat the zero approval; do not assume the first attempt hit the right spender.</li>
+</ol>
+<p>The bridge approval transaction is the precise identification starting point for this permission. A wallet-wide allowance inventory is the broader tool when the approval is one of many in the wallet, but it only lists spender addresses; the Approval event is the record that shows which spender is the bridge. If the goal is this bridge approval, choose the approval transaction; if the goal is wallet-wide cleanup, choose the inventory, identify the bridge’s spender there, and revoke that allowance.</p>
+    </div>
+    <section class="s608c366">
+      <h2 class="sfd47c21">Related stories</h2>
+      <ul class="sa90e6d4">
+        <li><a href="/which-renbridge-replacement-to-use-for-each-cross-chain-job/">Which RenBridge replacement to use for each cross-chain job?</a></li>
+        <li><a href="/how-do-i-buy-a-token-using-its-contract-address-verify-it-first/">How Do I Buy a Token Using Its Contract Address? Verify It First</a></li>
+        <li><a href="/which-wallet-to-use-with-thorswap-for-native-bitcoin-swaps/">Which wallet to use with THORSwap for native Bitcoin swaps?</a></li>
+        <li><a href="/tron-swap-no-liquidity-found-for-token/">TRON swap: no liquidity found for token</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="s68d4aa4">
+  <div class="s391985a sb73b682">
+    <p class="sfe2a340">Blocktape</p>
+    <nav class="s68d87bb" aria-label="Site">
+      <ul>
+        <li><a href="/">Front page</a></li>
+        <li><a href="/archive/">All posts</a></li>
+        <li><a href="/about/">Masthead</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+      </ul>
+    </nav>
+    <p class="s2c909db">Independent crypto coverage, for information only.</p>
+    <p class="s57d7fcf">© 2026 Blocktape</p>
+  </div>
+</footer>
+</body>
+</html>
