@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to recover a Monad bridge transfer on the wrong network</title>
+<meta name="description" content="Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract…">
+<link rel="canonical" href="https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f3f4f7">
+<meta name="author" content="The Blocktape Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blocktape">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to recover a Monad bridge transfer on the wrong network">
+<meta property="og:description" content="Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract…">
+<meta property="og:url" content="https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/">
+<meta property="og:image" content="https://aboutdefi.github.io/assets/covers/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to recover a Monad bridge transfer on the wrong network"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to recover a Monad bridge transfer on the wrong network">
+<meta name="twitter:description" content="Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract…">
+<meta property="article:published_time" content="2026-12-07T09:20:06+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5cca27938f.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blocktape" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/#article",
+      "headline": "How to recover a Monad bridge transfer on the wrong network",
+      "isAccessibleForFree": true,
+      "description": "Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract…",
+      "datePublished": "2026-12-07T09:20:06+00:00",
+      "dateModified": "2026-12-07T09:20:06+00:00",
+      "url": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/",
+      "mainEntityOfPage": {
+        "@id": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "wordCount": 967,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aboutdefi.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to recover a Monad bridge transfer on the wrong network",
+          "item": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://aboutdefi.github.io/#org",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://aboutdefi.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aboutdefi.github.io/#website",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Blocktape reports crypto news: exchange and market moves, protocol upgrades, token launches, security incidents, regulation and enforcement across chains."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/#webpage",
+      "url": "https://aboutdefi.github.io/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network/",
+      "name": "How to recover a Monad bridge transfer on the wrong network",
+      "isPartOf": {
+        "@id": "https://aboutdefi.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1723f48" href="#main">Skip to main content</a>
+<header class="s7ad23b1">
+  <div class="s391985a s96dce8e">
+    <a class="se6ac7dd" href="/">Blocktape</a>
+    <p class="s0856806">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s391985a s769e092">
+  <div class="sa3952f2">
+    <header class="s4d4a408">
+      <h1 class="se0278f7">How to recover a Monad bridge transfer on the wrong network</h1>
+<p class="sd06bb4e">Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract…</p>      <p class="s9113865">
+        <span class="s12e7d28">The Blocktape Editors</span>
+        <span class="s27d9430"><time class="sf928d55" datetime="2026-12-07T09:20:06+00:00">Dec 7, 2026 · 09:20 UTC</time><span class="sd47928e">5 min read</span></span>
+        <span class="s2da8688">59f1bf</span>
+      </p>
+    </header>
+    <figure class="s154f77a"><img width="1200" height="630" fetchpriority="high" class="scecec1a" src="/assets/covers/how-to-recover-a-monad-bridge-transfer-on-the-wrong-network.jpg" alt="How to recover a Monad bridge transfer on the wrong network"></figure>
+    <div class="s4d974d2">
+      <p>Monad bridge assets sent to the wrong network are often recoverable when they reach an EVM account whose key the treasury controls. Exchange and contract recipients depend on their own recovery capability; an inaccessible recipient can make recovery impossible. Once the actual destination and recipient are known, the <a href="https://monad-bridge.org" rel="noopener">Monad bridge</a> moves accessible assets to the intended network through an authorized new transfer. Recovery follows delivery and control of the recipient.</p><h2>Monad bridge recovery starts with the delivery record</h2><p>A Monad bridge source receipt shows the transfer that was submitted; the destination record shows where assets arrived or where execution stopped. Start with the transaction evidence, especially when the expected Monad balance is missing.</p><p>Record these parts of the transfer before choosing a recovery action:</p><ul><li>Source transaction hash, receipt status and amount.</li><li>Routed destination network and destination transaction hash, if one exists.</li><li>Recipient address and its account type on the destination network.</li><li>Token contract address and balance on that network.</li></ul><p>Read the source receipt alongside the bridge message or route record, then inspect the destination network. A successful source transaction can precede an unfinished destination step. A destination receipt that credits the recipient points to an access problem instead: the assets are there, but the treasury is looking on another network or using an account that cannot move them. Match the token contract as well as the symbol; identical symbols can identify different assets.</p><h2>Recover assets from the actual recipient</h2><p>The recovery action depends on who can authorize a transaction from the recipient on the network that received the assets. Establish that control before arranging gas or signing another transfer.</p><h3>Key-controlled EVM account</h3><p>An EVM account controlled by the treasury’s key is the most direct case. The telltale sign is a destination balance at that account’s address while the wallet is displaying Monad or another network. Open the network named in the delivery record, display the token using its contract address, and arrange that network’s native asset for gas. Then authorize a new transfer to the intended network.</p><p>For example, a treasury operator expects USDC on Monad but finds the recorded recipient and USDC contract on Base. The operator opens Base in the controlling wallet, confirms the balance, funds gas and approves a transfer to Monad. The Base balance falls after that transaction, and the new destination receipt accounts for the balance on Monad. Keep both transfer hashes; the second transfer is the recovery action, not a reversal of the first.</p><h3>Exchange recipient</h3><p>An exchange deposit address belongs to the custodian’s system, even when the treasury supplied the address. A destination receipt showing delivery there calls for a recovery request to the exchange, with the network, token contract, amount and transaction hashes. The exchange’s ability and willingness to credit or return the asset determine the outcome. Treasury wallet credentials cannot move funds held by that recipient.</p><h3>Smart wallet recipient</h3><p>A smart wallet address needs a closer control check. Its owners may control a deployment on Monad without controlling the identical address on the network that received the assets. Each network has its own contract state: deployment, owners, signature threshold and modules can differ. The matching address alone gives the owners no transaction authority there.</p><p>Inspect the actual destination deployment and confirm that the treasury’s current signers can meet its rules. If the address is undeployed, recovery may depend on recreating the wallet at that address with the required factory and original configuration; Safe is one example of this pattern. A different contract already occupying the address, or a deployment whose authorization the treasury cannot satisfy, may leave the assets inaccessible. Treat deployment as a controlled recovery operation and record who approved it.</p><h3>Attested CCTP burn with a failed mint</h3><p>CCTP has a separate unfinished-execution case for USDC. A confirmed burn followed by an attestation and a failed destination mint leaves an existing message available for an eligible mint retry. First match the burn transaction, attestation, encoded destination and recipient, and confirm that the mint has not already succeeded. The retry relies on that attested message; another burn creates another transfer.</p><p>Submit the eligible mint on the destination encoded in the original CCTP message. Its destination remains binding. If it names the wrong network, complete the mint there, establish control of the credited recipient, and authorize a new transfer toward Monad. A failed mint without an available attestation is not ready for this retry.</p><h2>Keep the recovery decision and incident record</h2><p>The incident record should connect the observed delivery to the action the treasury authorized. Retain source and destination hashes, token contracts, route and recipient details, approvals, signer authorization, recovery transaction hashes and the final balance reconciliation. If no account, custodian or contract can execute the needed action, record that custody limit rather than repeatedly submitting transactions.</p><p>Before repeating the route, require a reviewer to compare the recipient <em>on the chosen destination network</em> with the treasury’s intended account and to confirm its signing or deployment authority. That review catches the smart wallet case that a matching address alone can hide. Reject any recovery request for a private key or seed phrase: it is credential theft.</p><h2>Wrong-network bridge recovery questions</h2><h3>Can a completed bridge transfer be cancelled?</h3><p>A completed delivery cannot be cancelled. Moving the assets again requires a new transaction authorized by whoever controls the delivered recipient.</p><h3>Should bridge recovery ask for my seed phrase?</h3><p>No. Legitimate recovery does not require disclosing a seed phrase or private key to a person, form or support agent. Use the treasury’s normal signing process for any authorized transaction.</p><h3>Can identical token symbols represent different assets?</h3><p>Yes. Identify each asset by its network and token contract, then reconcile that contract’s balance against the receipt. A familiar symbol in a wallet display is insufficient for deciding which asset arrived or which one to transfer.</p>
+    </div>
+    <section class="s608c366">
+      <h2 class="sfd47c21">Related stories</h2>
+      <ul class="sa90e6d4">
+        <li><a href="/shiba-swap-vs-centralized-exchange-for-trading-shib/">Shiba Swap vs centralized exchange for trading SHIB</a></li>
+        <li><a href="/how-does-polygon-bridge-verify-withdrawal-proofs-receipt-checkpoint/">How does Polygon bridge verify withdrawal proofs? Receipt + checkpoint</a></li>
+        <li><a href="/mantle-bridge-token-approval-vs-inventory-pick-what-you-can-trace/">Mantle bridge token approval vs inventory: pick what you can trace</a></li>
+        <li><a href="/which-renbridge-replacement-to-use-for-each-cross-chain-job/">Which RenBridge replacement to use for each cross-chain job?</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="s68d4aa4">
+  <div class="s391985a sb73b682">
+    <p class="sfe2a340">Blocktape</p>
+    <nav class="s68d87bb" aria-label="Site">
+      <ul>
+        <li><a href="/">Front page</a></li>
+        <li><a href="/archive/">All posts</a></li>
+        <li><a href="/about/">Masthead</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+      </ul>
+    </nav>
+    <p class="s2c909db">Independent crypto coverage, for information only.</p>
+    <p class="s57d7fcf">© 2026 Blocktape</p>
+  </div>
+</footer>
+</body>
+</html>
