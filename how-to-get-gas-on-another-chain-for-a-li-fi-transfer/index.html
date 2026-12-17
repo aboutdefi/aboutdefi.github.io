@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get gas on another chain for a LI.FI bridge transfer</title>
+<meta name="description" content="For a LI.FI bridge transfer, check whether the route allocates native gas on the destination chain; otherwise, fund that gas separately.">
+<link rel="canonical" href="https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f3f4f7">
+<meta name="author" content="The Blocktape Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blocktape">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to get gas on another chain for a LI.FI transfer">
+<meta property="og:description" content="For a LI.FI bridge transfer, check whether the route allocates native gas on the destination chain; otherwise, fund that gas separately.">
+<meta property="og:url" content="https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/">
+<meta property="og:image" content="https://aboutdefi.github.io/assets/covers/how-to-get-gas-on-another-chain-for-a-li-fi-transfer-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to get gas on another chain for a LI.FI transfer"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to get gas on another chain for a LI.FI transfer">
+<meta name="twitter:description" content="For a LI.FI bridge transfer, check whether the route allocates native gas on the destination chain; otherwise, fund that gas separately.">
+<meta property="article:published_time" content="2026-12-17T19:39:47+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5cca27938f.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blocktape" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/#article",
+      "headline": "How to get gas on another chain for a LI.FI transfer",
+      "isAccessibleForFree": true,
+      "description": "For a LI.FI bridge transfer, check whether the route allocates native gas on the destination chain; otherwise, fund that gas separately.",
+      "datePublished": "2026-12-17T19:39:47+00:00",
+      "dateModified": "2026-12-17T19:39:47+00:00",
+      "url": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/",
+      "mainEntityOfPage": {
+        "@id": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "wordCount": 366,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-get-gas-on-another-chain-for-a-li-fi-transfer-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-get-gas-on-another-chain-for-a-li-fi-transfer-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-get-gas-on-another-chain-for-a-li-fi-transfer-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aboutdefi.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to get gas on another chain for a LI.FI transfer",
+          "item": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://aboutdefi.github.io/#org",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://aboutdefi.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aboutdefi.github.io/#website",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Blocktape reports crypto news: exchange and market moves, protocol upgrades, token launches, security incidents, regulation and enforcement across chains."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/#webpage",
+      "url": "https://aboutdefi.github.io/how-to-get-gas-on-another-chain-for-a-li-fi-transfer/",
+      "name": "How to get gas on another chain for a LI.FI bridge transfer",
+      "isPartOf": {
+        "@id": "https://aboutdefi.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1723f48" href="#main">Skip to main content</a>
+<header class="s7ad23b1">
+  <div class="s391985a s96dce8e">
+    <a class="se6ac7dd" href="/">Blocktape</a>
+    <p class="s0856806">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s391985a s769e092">
+  <div class="sa3952f2">
+    <header class="s4d4a408">
+      <h1 class="se0278f7">How to get gas on another chain for a LI.FI transfer</h1>
+<p class="sd06bb4e">For a LI.FI bridge transfer, check whether the route allocates native gas on the destination chain; otherwise, fund that gas separately.</p>      <p class="s9113865">
+        <span class="s12e7d28">The Blocktape Editors</span>
+        <span class="s27d9430"><time class="sf928d55" datetime="2026-12-17T19:39:47+00:00">Dec 17, 2026 · 19:39 UTC</time><span class="sd47928e">2 min read</span></span>
+        <span class="s2da8688">beaedb</span>
+      </p>
+    </header>
+    <figure class="s154f77a"><img width="1200" height="630" fetchpriority="high" class="scecec1a" src="/assets/covers/how-to-get-gas-on-another-chain-for-a-li-fi-transfer.jpg" alt="How to get gas on another chain for a LI.FI transfer"></figure>
+    <div class="s4d974d2">
+      <p>After choosing a source asset and destination chain, use the LI.FI bridge route’s gas option if it offers one; otherwise, arrange the destination chain’s native token separately before your next transaction.</p>
+<p>Say you send an asset from Ethereum to Arbitrum and want to make another transaction after it arrives. That transaction needs Arbitrum’s native gas token, ETH. Your wallet’s Ethereum balance pays for transactions on Ethereum, not Arbitrum.</p>
+<p>Review the route’s receiving-asset breakdown before confirming. At this step, the <a href="https://aboutdefi.github.io/how-to-choose-an-erc-20-approval-cap-for-safer-bridging/">LI.FI bridge token approvals</a> matter too: the approval cap can affect how much of your source asset you authorize for the transfer. The lifi bridge route’s breakdown should show whether part of the sending asset is allocated to destination gas.</p>
+<h2>Does the route include destination gas?</h2>
+<p>A route with destination gas allocation converts part of your sending asset into native gas on the destination chain. That leaves less of the primary asset you planned to receive.</p>
+<p>For example, a route might split the value you send between the primary token and native gas. Check the amounts shown for both before confirming, so you know how much of the primary token will arrive and whether the gas amount suits the transaction you plan to make. The exact option depends on the route and its supported features.</p>
+<h2>What if the route has no gas allocation?</h2>
+<p>Arrange a separate source of the destination chain’s native token before you try to transact there. That could mean funding the destination wallet through another transfer or using another available way to acquire its native token.</p>
+<p>After the bridge transfer completes, switch your wallet to the destination chain and check its balances. Confirm that native gas is available before starting another transaction. A balance of the primary asset alone may not cover that network’s transaction fee.</p>
+<p>For developers building a route selector, the LI.FI SDK’s <code>getChains</code> method returns supported-chain records and accepts a <code>chainTypes</code> filter. A route’s gas option still depends on its supported features, so review the receiving-asset details for the specific transfer.</p>
+<p>Look again when you change the destination chain or route: the native token and available gas options can differ, so the route may require a separate way to fund gas.</p>
+    </div>
+    <section class="s608c366">
+      <h2 class="sfd47c21">Related stories</h2>
+      <ul class="sa90e6d4">
+        <li><a href="/triple-a-can-convert-virtual-assets-to-local-currency-in-dubai/">Triple-A can convert virtual assets to local currency in Dubai</a></li>
+        <li><a href="/coinbase-adds-11-blackrock-ishares-etf-tokens-to-base/">Coinbase adds 11 BlackRock iShares ETF tokens to Base</a></li>
+        <li><a href="/circle-targets-march-31-2027-for-quantum-safe-product-keys/">Circle targets March 31, 2027 for quantum-safe product keys</a></li>
+        <li><a href="/coinbase-launches-57-u-s-stock-perpetual-futures/">Coinbase launches 57 U.S. stock perpetual futures</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="s68d4aa4">
+  <div class="s391985a sb73b682">
+    <p class="sfe2a340">Blocktape</p>
+    <nav class="s68d87bb" aria-label="Site">
+      <ul>
+        <li><a href="/">Front page</a></li>
+        <li><a href="/archive/">All posts</a></li>
+        <li><a href="/about/">Masthead</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+      </ul>
+    </nav>
+    <p class="s2c909db">Independent crypto coverage, for information only.</p>
+    <p class="s57d7fcf">© 2026 Blocktape</p>
+  </div>
+</footer>
+</body>
+</html>
