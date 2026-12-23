@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check if a crypto swap went through | Blocktape</title>
+<meta name="description" content="To check if a crypto swap went through, find its transaction hash, read the status on the matching network, then verify the tokens received.">
+<link rel="canonical" href="https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#f3f4f7">
+<meta name="author" content="The Blocktape Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blocktape">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to check if a crypto swap went through and what you received">
+<meta property="og:description" content="To check if a crypto swap went through, find its transaction hash, read the status on the matching network, then verify the tokens received.">
+<meta property="og:url" content="https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/">
+<meta property="og:image" content="https://aboutdefi.github.io/assets/covers/how-to-check-if-a-crypto-swap-went-through-and-what-you-received-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to check if a crypto swap went through and what you received"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to check if a crypto swap went through and what you received">
+<meta name="twitter:description" content="To check if a crypto swap went through, find its transaction hash, read the status on the matching network, then verify the tokens received.">
+<meta property="article:published_time" content="2026-12-23T08:20:02+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5cca27938f.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blocktape" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/#article",
+      "headline": "How to check if a crypto swap went through and what you received",
+      "isAccessibleForFree": true,
+      "description": "To check if a crypto swap went through, find its transaction hash, read the status on the matching network, then verify the tokens received.",
+      "datePublished": "2026-12-23T08:20:02+00:00",
+      "dateModified": "2026-12-23T08:20:02+00:00",
+      "url": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/",
+      "mainEntityOfPage": {
+        "@id": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "wordCount": 369,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-check-if-a-crypto-swap-went-through-and-what-you-received-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-check-if-a-crypto-swap-went-through-and-what-you-received-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://aboutdefi.github.io/assets/covers/how-to-check-if-a-crypto-swap-went-through-and-what-you-received-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aboutdefi.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to check if a crypto swap went through and what you received",
+          "item": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://aboutdefi.github.io/#org",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aboutdefi.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://aboutdefi.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aboutdefi.github.io/#website",
+      "name": "Blocktape",
+      "url": "https://aboutdefi.github.io/",
+      "publisher": {
+        "@id": "https://aboutdefi.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Blocktape reports crypto news: exchange and market moves, protocol upgrades, token launches, security incidents, regulation and enforcement across chains."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/#webpage",
+      "url": "https://aboutdefi.github.io/how-to-check-if-a-crypto-swap-went-through-and-what-you-received/",
+      "name": "How to check if a crypto swap went through | Blocktape",
+      "isPartOf": {
+        "@id": "https://aboutdefi.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s1723f48" href="#main">Skip to main content</a>
+<header class="s7ad23b1">
+  <div class="s391985a s96dce8e">
+    <a class="se6ac7dd" href="/">Blocktape</a>
+    <p class="s0856806">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s391985a s769e092">
+  <div class="sa3952f2">
+    <header class="s4d4a408">
+      <h1 class="se0278f7">How to check if a crypto swap went through and what you received</h1>
+<p class="sd06bb4e">To check if a crypto swap went through, find its transaction hash, read the status on the matching network, then verify the tokens received.</p>      <p class="s9113865">
+        <span class="s12e7d28">The Blocktape Editors</span>
+        <span class="s27d9430"><time class="sf928d55" datetime="2026-12-23T08:20:02+00:00">Dec 23, 2026 · 08:20 UTC</time><span class="sd47928e">2 min read</span></span>
+        <span class="s2da8688">2129ea</span>
+      </p>
+    </header>
+    <figure class="s154f77a"><img width="1200" height="630" fetchpriority="high" class="scecec1a" src="/assets/covers/how-to-check-if-a-crypto-swap-went-through-and-what-you-received.jpg" alt="How to check if a crypto swap went through and what you received"></figure>
+    <div class="s4d974d2">
+      <p>To check whether a SyncSwap swap went through, find its transaction hash in your wallet, search it on the matching network’s block explorer, and read the transaction receipt; a successful receipt means the swap executed, while the token transfers or your balance show what you received. A transaction hash is the identifier for a submitted transaction on its blockchain, and the receipt is the network record of whether it succeeded or reverted.</p>
+<p>After a swap, the wallet’s confirmation screen shows what the wallet reported at the time, while the on-chain record shows the transaction’s execution. SyncSwap’s <a href="https://aboutdefi.github.io/how-to-follow-tokens-after-you-click-swap-on-syncswap/">token follow-up after a swap</a> is useful when the next question is where the received asset appears.</p>
+<h2>Where do you find the swap status?</h2>
+<p>Open your wallet’s activity or transaction details, select the swap, and copy its transaction hash. Note the network shown there: SyncSwap swaps can use networks such as zkSync Era or Linea, and the hash must be searched on the network where the transaction was submitted.</p>
+<p>Paste the hash into that network’s block explorer. Read the transaction status and receipt: a pending transaction has not finished executing, so wait for the network to update the record before deciding whether the swap succeeded.</p>
+<p>An EVM transaction receipt reports whether execution succeeded or reverted. A reverted transaction did not complete the swap, although the network may still charge gas for processing it; check the receipt rather than treating a wallet submission message as proof of completion.</p>
+<h2>How do you confirm what you received?</h2>
+<p>After a successful receipt, inspect the transaction’s token transfers or check your token balance on the same network. The receipt confirms execution, but the output details or balance confirm which asset arrived and how much.</p>
+<p>A wallet’s token list can lag behind the transaction. If the new asset is missing, confirm that the wallet is viewing the transaction’s network, then check the token address in the transfer details and add or view that exact token on the same network. A ticker or token name alone may not identify the right asset.</p>
+<p>Use the receipt to decide what to do next: wait while the transaction is pending, investigate a reverted receipt, or verify the output asset and amount after success.</p>
+    </div>
+    <section class="s608c366">
+      <h2 class="sfd47c21">Related stories</h2>
+      <ul class="sa90e6d4">
+        <li><a href="/claude-flags-frozen-bitcoin-payment-channels-in-anthropics-crypto-note/">Claude flags frozen Bitcoin payment channels in Anthropic’s crypto notes</a></li>
+        <li><a href="/texas-puc-shifts-grid-fees-for-bitcoin-miners-and-data-centers/">Texas PUC shifts grid fees for Bitcoin miners and data centers</a></li>
+        <li><a href="/strategys-latest-bitcoin-buy-pushes-holdings-to-855-000-btc/">Strategy’s latest bitcoin buy pushes holdings to 855,000 BTC</a></li>
+        <li><a href="/how-to-add-arbitrum-one-to-metamask/">How to Add Arbitrum One to MetaMask</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="s68d4aa4">
+  <div class="s391985a sb73b682">
+    <p class="sfe2a340">Blocktape</p>
+    <nav class="s68d87bb" aria-label="Site">
+      <ul>
+        <li><a href="/">Front page</a></li>
+        <li><a href="/archive/">All posts</a></li>
+        <li><a href="/about/">Masthead</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+      </ul>
+    </nav>
+    <p class="s2c909db">Independent crypto coverage, for information only.</p>
+    <p class="s57d7fcf">© 2026 Blocktape</p>
+  </div>
+</footer>
+</body>
+</html>
